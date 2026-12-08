@@ -18,7 +18,7 @@ nav{display:flex;gap:1rem;margin-bottom:2rem}section{margin:2rem 0}h2{border-bot
 <h3>设备上的数据</h3>
 <p>预览、裁切和文字识别在你的设备上完成。导入的照片和分析报告仅用于当前会话。主动收藏的链接和备忘保存于设备设置中，可在「来源」逐条删除。API 凭证保存在系统钥匙串里，可在「设置 → 管理 API 凭证」清除。</p>
 <h3>第三方服务</h3>
-<p>如你确认联网分析，已配置的 OpenAI 会收到照片、选区和文字线索，以查询服装和公开报道。AWS Rekognition 会收到照片以查询明星候选。服务按照各自的条款处理数据。Google 或 Bing 会收到你在其搜索网页提交的词语或图片。应用内没有广告或跨应用跟踪。</p>
+<p>如你确认联网分析，应用会把照片、选区和文字线索发送到你所选择的 OpenAI 或 OpenAI 兼容接口，用于分析穿搭。应用会在发送前显示接收服务的地址。若同时配置了 AWS Rekognition，AWS 会收到照片以查询明星候选。各服务按照自己的条款处理数据。Google 或 Bing 会收到你在其搜索网页提交的词语或图片。应用内没有广告或跨应用跟踪。</p>
 <p><a href="https://openai.com/policies/privacy-policy/">OpenAI</a> · <a href="https://aws.amazon.com/privacy/">AWS</a> · <a href="https://policies.google.com/privacy">Google</a> · <a href="https://privacy.microsoft.com/privacystatement">Microsoft</a></p>
 <h3>删除与撤回</h3>
 <p>可随时取消一次提交、清除本机凭证或不再使用某项服务。已经发出的请求受提供商的保留和删除政策约束。在「文件」中导出的图片需要从对应位置另行删除。</p>
@@ -31,7 +31,7 @@ nav{display:flex;gap:1rem;margin-bottom:2rem}section{margin:2rem 0}h2{border-bot
 <h3>On-device data</h3>
 <p>Preview, cropping and OCR run on your device. Imported photos and reports are used in the current session. Saved links and notes remain in app preferences and can be deleted individually in Sources. Optional API credentials are saved to the device Keychain. Remove them under Settings → Manage API credentials.</p>
 <h3>Third-party services</h3>
-<p>When you approve an online analysis, the configured OpenAI service receives the photo, crop and clues for outfit research and public coverage. AWS Rekognition receives the photo for celebrity search. Their terms govern processing. Google or Bing receives search words or photos you submit in its web flow. The app has no advertising or cross-app tracking.</p>
+<p>When you approve an online analysis, the OpenAI or OpenAI-compatible provider you selected receives the photo, crop and clues for outfit analysis. The app shows the receiving service before sending. If AWS Rekognition is also configured, AWS receives the photo for celebrity search. Each provider processes data under its own terms. Google or Bing receives search words or photos you submit in its web flow. The app has no advertising or cross-app tracking.</p>
 <p><a href="https://openai.com/policies/privacy-policy/">OpenAI</a> · <a href="https://aws.amazon.com/privacy/">AWS</a> · <a href="https://policies.google.com/privacy">Google</a> · <a href="https://privacy.microsoft.com/privacystatement">Microsoft</a></p>
 <h3>Deletion and consent</h3>
 <p>You can cancel before sending an analysis, remove a local credential, or stop using a provider. The provider’s retention and deletion policies apply to requests already sent. Delete exported images separately in Files.</p>
